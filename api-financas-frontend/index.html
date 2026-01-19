@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Finanças</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- 🔐 LOGIN -->
+  <div id="login">
+    <h2>Login</h2>
+
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+    <input type="text" id="linkedin" placeholder="LinkedIn">
+
+    <button onclick="login()">Entrar</button>
+    <p id="msg" class="erro"></p>
+  </div>
+
+  <!-- 📊 DADOS -->
+  <div id="dados" style="display:none;">
+    <div class="topo">
+      <h2>Dashboard de Gastos</h2>
+      <button id="btnVoltar" class="btn-voltar">Sair</button>
+    </div>
+
+    <div class="botoes">
+      <button onclick="carregarView('banco')">Banco</button>
+      <!--<button onclick="carregarView('base')">Base</button>-->
+      <button onclick="carregarView('recorrentes')">Recorrentes</button>
+      <button onclick="carregarView('fornecedores')">Fornecedores</button>
+      <button onclick="carregarView('duplicadas')">Duplicadas</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
